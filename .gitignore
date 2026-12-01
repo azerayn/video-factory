@@ -1,0 +1,11 @@
+# Yerel video projeleri ve üretim dosyaları
+/videos/*
+!/videos/_template/
+
+# Yerel ayarlar ve geçici dosyalar
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+node_modules/
